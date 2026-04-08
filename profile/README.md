@@ -12,7 +12,6 @@
   <text x="44" y="72" font-family="Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="800" fill="#72EEFF" letter-spacing="-1">Wayv</text>
   <text x="44" y="108" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="400" fill="#FFFFFF" opacity="0.9">Talk and Broadband for Business</text>
   <text x="44" y="138" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="300" fill="#72EEFF" opacity="0.7">Sheffield, UK  ·  wayvtalk.com</text>
-  <!-- decorative dots -->
   <circle cx="820" cy="50" r="40" fill="#E04DFF" opacity="0.15"/>
   <circle cx="760" cy="120" r="24" fill="#72EEFF" opacity="0.12"/>
   <circle cx="840" cy="130" r="16" fill="#06FCAA" opacity="0.2"/>
@@ -34,10 +33,10 @@ This GitHub organisation is where we develop **AI & Automation tools** — for o
 
 | Area | Description |
 |---|---|
-| 🤖 **AI Automation** | Smart workflows that eliminate manual ops work |
-| 📡 **Telecoms Tooling** | Internal tools for provisioning, billing, and network ops |
-| 🧠 **Customer AI** | Intelligent assistants and automation for our SME customers |
-| 🔧 **Platform Infra** | The glue that holds it all together |
+| **AI Automation** | Smart workflows that eliminate manual ops work |
+| **Telecoms Tooling** | Internal tools for provisioning, billing, and network ops |
+| **Customer AI** | Intelligent assistants and automation for our SME customers |
+| **Platform Infra** | The glue that holds it all together |
 
 ---
 
@@ -53,15 +52,15 @@ This GitHub organisation is where we develop **AI & Automation tools** — for o
 
 ### Currently Building
 
-> 🚧 &nbsp;**Watch this space.** Early days — big plans.
+> **Watch this space.** Early days — big plans.
 
 ---
 
 <div align="center">
 
-🌐 &nbsp;[wayvtalk.com](https://wayvtalk.com) &nbsp;&nbsp;·&nbsp;&nbsp;
-💼 &nbsp;[LinkedIn](https://linkedin.com/company/wayv) &nbsp;&nbsp;·&nbsp;&nbsp;
-🐦 &nbsp;[Twitter / X](https://x.com/wayvtalk) &nbsp;&nbsp;·&nbsp;&nbsp;
-📧 &nbsp;[Contact Us](https://wayvtalk.com/contact)
+[wayvtalk.com](https://wayvtalk.com) &nbsp;&nbsp;·&nbsp;&nbsp;
+[LinkedIn](https://linkedin.com/company/wayv) &nbsp;&nbsp;·&nbsp;&nbsp;
+[Twitter / X](https://x.com/wayvtalk) &nbsp;&nbsp;·&nbsp;&nbsp;
+[Contact Us](https://wayvtalk.com/contact)
 
 </div>
